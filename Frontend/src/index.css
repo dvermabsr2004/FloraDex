@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jungle-bg: #071910;
+  --color-jungle-bg-deep: #04110A;
+  --color-jungle-card: #0F291B;
+  --color-jungle-card-elevated: #143322;
+  --color-jungle-surface-soft: #183B28;
+  --color-jungle-border: rgba(124, 184, 138, 0.2);
+  --color-jungle-border-gold: rgba(218, 174, 78, 0.38);
+
+  --color-jungle-text: #F2F7F3;
+  --color-jungle-muted: #98B9A2;
+  --color-jungle-sage: #74C68D;
+
+  --color-jungle-gold: #D5A848;
+  --color-jungle-gold-light: #E9C670;
+  --color-jungle-on-gold: #182314;
+
+  --color-jungle-emerald: #2E9E5B;
+  --color-jungle-coral: #FF7A6B;
+  --color-jungle-coral-bg: rgba(167, 57, 47, 0.24);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.jungle-canopy-bg {
+  background-color: #071910;
+  background-image:
+    linear-gradient(180deg, rgba(6, 22, 13, 0.68) 0%, rgba(5, 19, 11, 0.80) 55%, rgba(4, 15, 9, 0.90) 100%),
+    url('./assets/images/jungle_bg.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+}
+
+.jungle-glass-card {
+  background: linear-gradient(160deg, rgba(20, 51, 34, 0.88) 0%, rgba(12, 34, 22, 0.92) 100%);
+  border: 1px solid rgba(124, 184, 138, 0.2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.jungle-gold-btn {
+  background: linear-gradient(180deg, #E3B95B 0%, #C69534 100%);
+  color: #162212;
+  box-shadow: 0 6px 20px rgba(213, 168, 72, 0.28), inset 0 1px 0 rgba(255, 245, 210, 0.55);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
